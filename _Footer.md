@@ -1,14 +1,14 @@
-Install OpenSSH for Windows in powershell
+## Install OpenSSH for Windows in powershell
 
 [Get started with OpenSSH for Windows](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse?tabs=powershell)
 
-Terraform
+## Terraform
 
 [Command: apply](https://developer.hashicorp.com/terraform/cli/commands/apply)
 
 [Crazy fast Kubernetes Automation with Terraform](https://www.youtube.com/watch?v=kFt0OGd_LhI&ab_channel=ChristianLempa)
 
-Proxmox & Terraform
+## Proxmox & Terraform
 
 [How to deploy VMs in Proxmox with Terraform](https://austinsnerdythings.com/2021/09/01/how-to-deploy-vms-in-proxmox-with-terraform/)
 
@@ -18,6 +18,6 @@ Proxmox & Terraform
 
 [Creating VM takes over 10 minutes](https://github.com/Telmate/terraform-provider-proxmox/issues/325)
 
-Vagrant
+## Vagrant
 
 [Automate your virtual lab environment with Ansible and Vagrant](https://www.youtube.com/watch?v=7Di0twyxw1M&ab_channel=ChristianLempa)
