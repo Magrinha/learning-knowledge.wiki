@@ -18,6 +18,8 @@
 
 [Creating VM takes over 10 minutes](https://github.com/Telmate/terraform-provider-proxmox/issues/325)
 
+[Proxmox virtual machine *automation* in Terraform](https://www.youtube.com/watch?v=dvyeoDBUtsU&ab_channel=ChristianLempa)
+
 ## Vagrant
 
 [Automate your virtual lab environment with Ansible and Vagrant](https://www.youtube.com/watch?v=7Di0twyxw1M&ab_channel=ChristianLempa)
