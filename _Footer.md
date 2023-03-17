@@ -25,6 +25,8 @@
 
 [Proxmox virtual machine *automation* in Terraform](https://www.youtube.com/watch?v=dvyeoDBUtsU&ab_channel=ChristianLempa)
 
+[github terraform proxmox automation ref video](https://github.com/ChristianLempa/boilerplates/tree/main/terraform/proxmox)
+
 [Using Terraform and Cloud-Init to deploy and automatically monitor Proxmox instances](https://yetiops.net/posts/proxmox-terraform-cloudinit-saltstack-prometheus/#define-an-instance)
 
 ##proxmox & windows
@@ -34,3 +36,5 @@
 ## Vagrant
 
 [Automate your virtual lab environment with Ansible and Vagrant](https://www.youtube.com/watch?v=7Di0twyxw1M&ab_channel=ChristianLempa)
+
+
