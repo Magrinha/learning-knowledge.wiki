@@ -37,4 +37,4 @@
 
 [Automate your virtual lab environment with Ansible and Vagrant](https://www.youtube.com/watch?v=7Di0twyxw1M&ab_channel=ChristianLempa)
 
-
+[vagrant tutorial](https://github.com/ChristianLempa/videos/tree/main/vagrant-tutorial)
